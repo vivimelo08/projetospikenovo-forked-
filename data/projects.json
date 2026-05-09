@@ -1,0 +1,98 @@
+[
+  {
+    "id": 1,
+    "nome": "Densidade óssea e muscular em microgravidade",
+    "status": "intacto",
+    "bandeira": "https://flagcdn.com/w40/br.png",
+    "descricao": "Este experimento tem como objetivo analisar os efeitos da microgravidade na densidade óssea e muscular dos astronautas que ficam por longos períodos a bordo da ISS. A pesquisa busca entender como a falta de gravidade afeta o corpo humano e quais são as consequências a longo prazo.",
+    "passos": [
+      "Avaliar o dano ao experimento e determinar o que foi afetado;",
+      "Identificar as peças que precisam ser reparadas ou substituídas;",
+      "Remover as peças danificadas com cuidado para não prejudicar ainda mais o experimento;"
+    ]
+  },
+  {
+    "id": 2,
+    "nome": "Materiais resistentes à radiação espacial",
+    "status": "avariado",
+    "bandeira": "https://flagcdn.com/w40/us.png",
+    "descricao": "Experimento para testar materiais de proteção contra radiação cósmica em ambiente de microgravidade fora da estação. Os resultados devem embasar o desenvolvimento de trajes e revestimentos para futuras missões de longa duração.",
+    "passos": [
+      "Avaliar o dano ao revestimento externo;",
+      "Coletar amostras do material degradado;",
+      "Instalar painel de substituição temporário;"
+    ]
+  },
+  {
+    "id": 3,
+    "nome": "Comportamento de fluidos em microgravidade",
+    "status": "avariado",
+    "bandeira": "https://flagcdn.com/w40/fr.png",
+    "descricao": "Estudo sobre o comportamento de fluidos em estado de imponderabilidade para aplicações em propulsão e resfriamento de sistemas espaciais.",
+    "passos": [
+      "Verificar vazamentos no sistema de fluidos;",
+      "Substituir válvulas danificadas;",
+      "Reconfigurar circuito de fluxo;"
+    ]
+  },
+  {
+    "id": 4,
+    "nome": "Microrganismos em ambiente extremo",
+    "status": "intacto",
+    "bandeira": "https://flagcdn.com/w40/de.png",
+    "descricao": "Pesquisa sobre a adaptação de bactérias e fungos ao ambiente de microgravidade e alta radiação da ISS, com foco em riscos à saúde dos tripulantes.",
+    "passos": [
+      "Verificar integridade das câmaras de cultivo;",
+      "Registrar crescimento das amostras;",
+      "Coletar dados de metabolismo;"
+    ]
+  },
+  {
+    "id": 5,
+    "nome": "Crescimento de plantas em microgravidade",
+    "status": "intacto",
+    "bandeira": "https://flagcdn.com/w40/jp.png",
+    "descricao": "Avaliação do ciclo de vida de plantas em ambiente de microgravidade visando futuras missões de longa duração e autossuficiência alimentar no espaço.",
+    "passos": [
+      "Verificar sistema de irrigação;",
+      "Avaliar crescimento das raízes;",
+      "Registrar ciclo fotossintético;"
+    ]
+  },
+  {
+    "id": 6,
+    "nome": "Regeneração de tecidos em microgravidade",
+    "status": "avariado",
+    "bandeira": "https://flagcdn.com/w40/it.png",
+    "descricao": "Estudo sobre a capacidade de regeneração celular em condições de microgravidade para aplicações médicas e desenvolvimento de tratamentos para uso em terra.",
+    "passos": [
+      "Verificar incubadora de células;",
+      "Avaliar amostras sob microscópio;",
+      "Repor nutrientes no meio de cultura;"
+    ]
+  },
+  {
+    "id": 7,
+    "nome": "Comunicação por rádio no espaço",
+    "status": "intacto",
+    "bandeira": "https://flagcdn.com/w40/ru.png",
+    "descricao": "Testes de protocolos de comunicação de longa distância via ondas de rádio em ambiente espacial, visando melhorar a confiabilidade das transmissões.",
+    "passos": [
+      "Calibrar antenas transmissoras;",
+      "Verificar frequências de operação;",
+      "Registrar qualidade do sinal;"
+    ]
+  },
+  {
+    "id": 8,
+    "nome": "Cristalização de proteínas em microgravidade",
+    "status": "avariado",
+    "bandeira": "https://flagcdn.com/w40/cn.png",
+    "descricao": "Análise da formação de cristais de proteína em ambiente de baixa gravidade para desenvolvimento farmacêutico e pesquisa de novas moléculas terapêuticas.",
+    "passos": [
+      "Verificar temperatura da câmara;",
+      "Analisar cristais sob luz polarizada;",
+      "Substituir solução tampão degradada;"
+    ]
+  }
+]
